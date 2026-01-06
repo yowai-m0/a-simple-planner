@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="main/main.csproj" />
+  <Project Path="main2/main2.csproj" Id="970e0c89-1cf2-4705-aae5-ffbda47ac568" />
+  <Project Path="main3/main3.csproj" Id="373f24c6-db62-4bf9-b435-fa1f7d3f11f6" />
+</Solution>
